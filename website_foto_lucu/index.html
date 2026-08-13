@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for you ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="hearts" id="hearts"></div>
+
+  <header class="nav">
+    <div class="logo">♡ little website</div>
+    <div class="nav-actions">
+      <button id="musicBtn" class="icon-btn" title="Musik">♫</button>
+      <button id="themeBtn" class="icon-btn" title="Mode malam">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">a tiny corner made with love</span>
+        <h1>haloww , <span>camu.</span> ♡</h1>
+        <p class="lead">
+          Website kecil yang isinya foto-foto lucu,
+          dan tombol yang seharusnya tidak perlu dipencet dan
+          bisa bikin mood camu bagus
+        </p>
+
+        <div class="hero-buttons">
+          <button class="primary" id="surpriseBtn">🎁 buka kejutan</button>
+          <button class="secondary" id="scrollGallery">📸 lihat foto</button>
+        </div>
+
+        <div class="counter-card">
+          <span>jumlah kamu pencet tombol:</span>
+          <strong id="clickCount">0</strong>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="foto/foto1.jpg" alt="Foto utama">
+          <span class="sticker">cutie ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="message-section">
+      <div class="section-title">
+        <span>01</span>
+        <div>
+          <p class="mini">pesan random</p>
+          <h2>sory kalaw ada yang ilang</h2>
+        </div>
+      </div>
+
+      <div class="message-box">
+        <div class="quote">“</div>
+        <p id="randomMessage">pencet tombolnya. jangan cuma diliatin.</p>
+        <button id="randomBtn">🎲 random message</button>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-title">
+        <span>02</span>
+        <div>
+          <p class="mini">photo ucu</p>
+          <h2>empat foto manusia lucu hihi</h2>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <button class="photo-card big" data-index="0">
+          <img src="foto/foto1.jpg" alt="Foto 1">
+          <span>01</span>
+        </button>
+        <button class="photo-card" data-index="1">
+          <img src="foto/foto2.jpg" alt="Foto 2">
+          <span>02</span>
+        </button>
+        <button class="photo-card" data-index="2">
+          <img src="foto/foto3.jpg" alt="Foto 3">
+          <span>03</span>
+        </button>
+        <button class="photo-card" data-index="3">
+          <img src="foto/foto4.jpg" alt="Foto 4">
+          <span>04</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="game-section">
+      <div class="section-title">
+        <span>03</span>
+        <div>
+          <p class="mini">mini game</p>
+          <h2>coba pencet tombolnya.</h2>
+        </div>
+      </div>
+
+      <div class="game-box">
+        <p id="gameText">pencet tombol pink.</p>
+        <button id="runawayBtn" class="runaway">PENCET KALO BISA WLEE</button>
+        <small id="gameHint">ndaa bisa ya hahaha</small>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-card">
+        <div class="final-photo">
+          <img src="foto/foto4.jpg" alt="Foto terakhir">
+        </div>
+        <div>
+          <span class="eyebrow">one last thing</span>
+          <h2>semoga hari kamu selalu punya alasan kecil buat senyum. ♡</h2>
+          <p>
+            Kalau hari ini terasa biasa aja, setidaknya sekarang ada website
+            aneh yang dibuat khusus buat mood camu biar bisa lebih baikk.
+          </p>
+          <button class="primary" id="loveBtn">💗 pencet terakhir</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>made with questionable amounts of effort ♡</footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <button class="close" id="closeModal">×</button>
+      <div class="modal-icon">🎀</div>
+      <h2 id="modalTitle">kejutan!</h2>
+      <p id="modalText">kamu berhasil menemukan sesuatu yang sebenarnya cuma divisi random.</p>
+      <button class="primary" id="modalBtn">mwehhehe</button>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="light-close" id="lightClose">×</button>
+    <button class="light-prev" id="lightPrev">‹</button>
+    <img id="lightImage" src="" alt="Preview">
+    <button class="light-next" id="lightNext">›</button>
+    <div class="light-caption" id="lightCaption"></div>
+  </div>
+
+  <audio id="music" loop>
+    <source src="sempurna.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
